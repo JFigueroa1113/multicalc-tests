@@ -1,3 +1,3 @@
 import { createContext } from 'react';
 
-export const OperandContext = createContext(null);
+export const OperandContext = createContext({ operand: 2 });
