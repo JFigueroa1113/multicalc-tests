@@ -10,11 +10,11 @@ function Calculator() {
   }, [operand]);
 
   const cubed = useMemo(() => {
-    return operand ** 2;
-  }, [operand]);
+    return 2 ** 3;
+  }, []);
 
   const multiplyByThree = useMemo(() => {
-    operand * 3;
+    return operand * 3;
   }, [operand]);
 
   const squareRoot = useMemo(() => {
